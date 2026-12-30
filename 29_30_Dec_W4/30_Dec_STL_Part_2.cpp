@@ -92,7 +92,74 @@ void solve()
     cout << dq[2] << endl;
 }
 
+void iterateOverSet(set<char> x)
+{
+    for (auto v : x)
+    {
+        cout << v << ", ";
+    }
+    cout << endl;
+}
+
+// 6. SET
+void setTut()
+{
+    // features.
+    // 1. insert/removes elements.
+    // 2. maintain distinct/unique or non-duplicate element.
+    // 3. always sorted.
+    // 4. set is non linear data structure means it uses tree like structure when storing the data.
+    set<char> st;
+    st.insert('a');
+    st.insert('c');
+    st.insert('b');
+    st.insert('d');
+    st.insert('e');
+    st.insert('c');
+    st.erase('b');
+    iterateOverSet(st);
+
+    //
+    // multiset<char> st1;
+    // st1.insert('a');
+    // st1.insert('b');
+    // st1.insert('c');
+    // st1.insert('a');
+    // st1.erase(st.find('a')); // find and delete the element.
+    // iterateOverSet(st1);
+}
+
+// NOTE:-
+// [] <- represent Linear data structure.
+// {} <- represent non-linear data structure.
+
+void priorityQueue()
+{
+    priority_queue<int> pq;
+    pq.push(1);
+    pq.push(2);
+    pq.push(5);
+    pq.push(3);
+    cout << pq.top() << endl;
+}
+
+// MAP.
+void mapEx()
+{
+    map<int, int> mp;
+    mp[3] = 100;
+    mp[10342] = 2;
+    mp[10000002] = 1;
+
+    // Anything that can be comparable can used as key.
+    map<vector<int>, int> mp1;
+    mp1[{2, 3}] = 1200;
+    mp1[{3, 1, 2}] = 2;
+    mp1[{1, 1, 1, 1, 1}] = 4;
+}
+
 signed main()
 {
-    solve();
+    // solve();
+    setTut();
 }
