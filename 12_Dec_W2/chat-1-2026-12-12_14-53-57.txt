@@ -1,0 +1,690 @@
+00:09:12	Lalit Gour:	link
+00:09:20	Guru Jadhav:	++
+00:10:00	Nitesh Patel:	a-> z
+00:10:00	ashutosh:	on dictionary
+00:10:00	Shobhit Jain:	alphabetically
+00:10:01	Aditya Aditya:	jo dict me pehle aye?
+00:10:01	Satyam Kumar Thakur:	lowest ascii value
+00:10:01	Lalit Gour:	dictionary wise
+00:10:02	rahul dagar:	alphabetically
+00:10:02	ABVIPSHA PRIYADARSHINI:	Dictionary order
+00:10:03	Aditya Raj Gupta:	alphabetically smallest string
+00:10:06	ashutosh:	on dictionary appear first
+00:10:07	Chaitran Nallapu:	Alphabet order
+00:10:11	Manish Senapati:	dictionary order
+00:10:12	Aayush Jaiswal:	2
+00:10:12	Nitesh Patel:	2 is smaller
+00:10:13	venkatesh varikuti:	2 1
+00:10:13	Chaitran Nallapu:	2
+00:10:13	Aditya Aditya:	2
+00:10:13	Chakradhar Maloth:	dictionary order
+00:10:14	Aditya Raj Gupta:	2
+00:10:14	Rashmi Sahu:	dictionary order
+00:10:14	Bhavi Rai:	2
+00:10:15	Aditya Srivastava:	2
+00:10:15	Saumesh Kumar Jena:	2
+00:10:15	PRATYUSH PANDEY:	2
+00:10:16	Aditya Srivastava:	2
+00:10:16	Nitesh Patel:	+2
+00:10:16	Sucheta Mondal:	alphabetical order
+00:10:16	Satyam Kumar Thakur:	2
+00:10:17	Lalit Gour:	2
+00:10:17	Goutham Reddy:	2
+00:10:19	Rashmi Sahu:	2
+00:10:19	Manish Senapati:	2
+00:10:20	Aditya Srivastava:	2
+00:10:23	Sucheta Mondal:	2
+00:11:13	Soumodipta Jana:	Good evening everyone
+00:11:13	Sampreeth:	https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/A
+00:11:34	Harshit Arya:	Replying to "Good evening everyone"
+
+good evening mate
+00:12:04	Guru Jadhav:	++
+00:12:06	Satyam Kumar Thakur:	yes
+00:12:07	Lokesh:	+1
+00:12:08	PRATYUSH PANDEY:	yes
+00:12:08	Chakradhar Maloth:	yes
+00:12:10	Pratyaksh Gour:	+1
+00:12:10	Nitesh Patel:	+1
+00:12:12	Goutham Reddy:	+1
+00:12:13	Sucheta Mondal:	+1
+00:12:13	Chakradhar Maloth:	+1
+00:12:13	Harshit Arya:	+1
+00:12:15	Rashmi Sahu:	+1
+00:12:15	Abhimanyu Raj Kumar. B (44):	+1
+00:12:15	Bhavi Rai:	+
+00:12:15	PRATYUSH PANDEY:	+1
+00:12:17	Rajkumar KS:	what is lexcico graphical?
+00:12:18	Utkarsh Bhardwaj:	+1
+00:12:18	Piyush Verma:	lexicograpy means
+00:12:18	Saumesh Kumar Jena:	0
+00:12:27	Abhimanyu Kumar:	again can you explain
+00:12:35	rahul dagar:	a[i],a[n-i]=a[n-i],a[i] then char value comparison
+00:12:39	Aditya Aditya:	there is only one such string in this case hence its lexo small right?
+00:13:26	Abhimanyu Raj Kumar. B (44):	+1
+00:13:29	Aditya Aditya:	+1
+00:13:30	PRATYUSH PANDEY:	+1
+00:13:31	Raj B:	+1
+00:13:32	Satyam Kumar Thakur:	+1
+00:13:34	Manish Senapati:	+1
+00:13:34	Nihal Jain:	+!
+00:13:35	Bhavi Rai:	+1
+00:13:35	Abhimanyu Kumar:	yes
+00:13:35	Rajkumar KS:	+1
+00:13:38	Lokesh:	+1
+00:13:41	Algo Zenith:	https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/A
+00:15:24	Nitesh Patel:	you can use pomotroid app for times https://pomotroid.com/
+00:17:13	Piyush Yadav:	sound is not comming
+00:17:47	Piyush Yadav:	ok sir
+00:18:02	Guru Jadhav:	in queue
+00:18:07	Aditya Raj Gupta:	solvedvoid solve() {    string s;    cin >> s;    for(int i=0,j=s.size()-1;i<j;i++,j--){        if(isalpha(s[i])&&isalpha(s[j])){            continue;        }else if(s[i]=='?'&&s[j]=='?'){            s[i]='a';            s[j]='a';        }else if(s[i]=='?'){            s[i]=s[j];        }else{            s[j]=s[i];        }    }    cout << s;}
+00:18:19	Aditya Aditya:	yea stuck in queue
+00:18:52	ashutosh:	#include<bits/stdc++.h>
+using namespace std;
+
+int main(){
+string s;
+cin>>s;
+int n = s.size();
+bool flag = true;
+for(int i = 0;i<n;i++){
+if(s[i]==s[n-i-1]){
+if(s[i]=='?' && s[n-i-1]=='?') {s[i] = 'a';s[n-i-1] = 'a';}
+else continue;
+}
+else {
+if(s[i]=='?') s[i] = s[n-i-1];
+else if(s[n-i-1]=='?') s[n-i-1] = s[i];
+else{
+flag = false;
+break;
+}
+
+}
+}
+if(!flag) cout<<-1;
+else cout<<s;
+}
+00:19:05	Sucheta Mondal:	Yeah struck in queue
+00:19:32	Coding World:	accepted
+00:19:32	Guru Jadhav:	everyone in AZ uses macbook
+00:19:39	ashutosh:	accepted
+00:19:39	Saumesh Kumar Jena:	i am not getting the logic here
+00:19:43	ashutosh:	done
+00:20:01	Aditya Raj Gupta:	two pointers
+00:20:05	ashutosh:	2 pointers
+00:20:47	Guru Jadhav:	case 1 = both start and end are ?, put 'a' at both places
+case 2 = either start or end is ? then replace the ? as non ? char
+00:21:15	ashutosh:	Reacted to "case 1 = both star..." with 👍
+00:21:38	Aditya Aditya:	yes
+00:21:42	Abhimanyu Kumar:	y
+00:21:43	Aditya Aditya:	Reacted to "case 1 = both star..." with 👍
+00:21:55	Lalit Gour:	a
+00:21:55	Aditya Aditya:	"a"
+00:21:57	Aditya Raj Gupta:	a
+00:21:59	Aayush Jaiswal:	a
+00:21:59	Sucheta Mondal:	a
+00:22:00	venkatesh varikuti:	if i pointing a
+00:22:01	ashutosh:	a
+00:22:01	Lokesh:	return -1
+00:22:01	ARIJIT DHARA:	a
+00:22:02	ashutosh:	a
+00:22:02	Abhimanyu Kumar:	a
+00:22:03	ashutosh:	a
+00:22:04	ashutosh:	a
+00:22:05	Aditya Raj Gupta:	a
+00:22:06	Chaitran Nallapu:	a
+00:22:08	Saumesh Kumar Jena:	a
+00:22:09	Bhavi Rai:	a
+00:22:29	Sucheta Mondal:	Accepted
+00:22:31	Aditya Aditya:	we want to encounter the smallest possible character while moving from left to right
+00:22:33	Sucheta Mondal:	O(n)
+00:23:23	Satyam Kumar Thakur:	+1
+00:23:23	ashutosh:	+1
+00:23:23	Aditya Aditya:	+1
+00:23:23	Lokesh:	+1
+00:23:24	Sumedhav Krishna:	+1
+00:23:25	Pratyaksh Gour:	+1
+00:23:25	Savya Raj:	+
+00:23:25	Abhimanyu Kumar:	y
+00:23:25	Gulshan Mehra:	+1
+00:23:25	Bhavi Rai:	+1
+00:23:28	Saumesh Kumar Jena:	+1
+00:23:29	Sucheta Mondal:	+1
+00:23:30	Mayur Nabha:	+1
+00:23:56	Guru Jadhav:	AC
+00:24:02	Aditya Aditya:	not lexo smallest possible
+00:24:23	Aditya Aditya:	aba
+00:24:24	Abhimanyu Kumar:	a
+00:24:24	Lokesh:	a
+00:24:24	Satyam Kumar Thakur:	a
+00:24:27	Saumesh Kumar Jena:	a
+00:24:43	Saumesh Kumar Jena:	a
+00:24:44	Pratyaksh Gour:	a
+00:24:45	Rashmi Sahu:	a
+00:24:45	Bhavi Rai:	a
+00:24:46	Lokesh:	a
+00:24:47	Rajkumar KS:	a
+00:24:49	Aditya Aditya:	z
+00:24:50	Lokesh:	z
+00:24:50	Bhavi Rai:	z
+00:24:50	Pratyaksh Gour:	z
+00:24:51	Saumesh Kumar Jena:	z
+00:24:52	Rashmi Sahu:	z
+00:24:52	Rajkumar KS:	z
+00:24:53	Lokesh:	z
+00:24:54	Gulshan Mehra:	z
+00:24:56	Sucheta Mondal:	z
+00:24:58	Satyam Kumar Thakur:	equal to left pointer
+00:25:10	Aditya Aditya:	equal to value of the other pointer if only one of it is ?
+00:25:11	Rajkumar KS:	suppose ? in middle?
+00:25:22	Aditya Aditya:	Replying to "suppose ? in middl..."
+
+set it to a, for smallest possible lexo
+00:25:28	Gulshan Mehra:	a
+00:25:31	Lokesh:	cout<<-1
+00:25:35	Saumesh Kumar Jena:	-1
+00:25:35	Gulshan Mehra:	no
+00:25:36	Lokesh:	not
+00:25:36	Rajkumar KS:	no
+00:25:41	Satyam Kumar Thakur:	a
+00:25:42	Lokesh:	a
+00:25:43	Saumesh Kumar Jena:	a
+00:25:44	Pratyaksh Gour:	a
+00:25:45	Gulshan Mehra:	a
+00:25:45	Vikash Raj:	a
+00:25:45	Bhavi Rai:	a
+00:26:00	Aditya Aditya:	yes
+00:26:01	Lokesh:	+1
+00:26:01	Aditya Aditya:	+1
+00:26:03	Satyam Kumar Thakur:	+1
+00:26:04	Rajkumar KS:	+1
+00:26:04	ashutosh:	+1
+00:26:04	Gulshan Mehra:	+1
+00:26:05	PRATYUSH PANDEY:	+1
+00:26:05	Saumesh Kumar Jena:	+1
+00:26:05	Savya Raj:	+1
+00:27:14	praveen prajapat:	sir is a warrior
+00:27:22	Rajkumar KS:	mid
+00:27:42	PRATYUSH PANDEY:	Where are you joining from?
+00:28:04	Karthikeya Puttagunta:	Where you at now ?
+00:28:06	Guru Jadhav:	bhai -4, mai to 10 15 degree me he dead hu
+00:28:26	Aditya Aditya:	a
+00:28:28	Pratyaksh Gour:	a
+00:28:29	Savya Raj:	a
+00:28:29	Lalit Gour:	a
+00:28:30	venkatesh varikuti:	a
+00:28:31	Aditya Raj Gupta:	both a
+00:28:32	Chakradhar Maloth:	a
+00:28:59	Aditya Aditya:	s[j]
+00:29:01	Lokesh:	s[j]
+00:29:05	Bhavi Rai:	s[j]
+00:29:06	Aditya Raj Gupta:	s[j]
+00:29:12	Lokesh:	s[i]
+00:29:17	Bhavi Rai:	s[i]
+00:29:18	Aditya Raj Gupta:	s[i]
+00:29:26	Aditya Aditya:	-1
+00:29:27	Lokesh:	-1
+00:29:32	Aditya Raj Gupta:	check if both are same
+00:29:33	Lokesh:	cout<<-1;
+00:29:37	Chaitran Nallapu:	Return
+00:29:41	Aditya Aditya:	aahh yes
+00:30:10	ashutosh:	#include<bits/stdc++.h>
+using namespace std;
+
+int main(){
+string s;
+cin>>s;
+int n = s.size();
+bool flag = true;
+for(int i = 0;i<n;i++){
+if(s[i]==s[n-i-1]){
+if(s[i]=='?' && s[n-i-1]=='?') {s[i] = 'a';s[n-i-1] = 'a';}
+else continue;
+}
+else {
+if(s[i]=='?') s[i] = s[n-i-1];
+else if(s[n-i-1]=='?') s[n-i-1] = s[i];
+else{
+flag = false;
+break;
+}
+
+}
+}
+if(!flag) cout<<-1;
+else cout<<s;
+}
+00:30:14	Mohanasundharam:	it supposed in else if instead else { if}
+00:30:17	Lokesh:	why we need flag var possible sir?
+00:30:29	ARIJIT DHARA:	middle ele can be ?
+00:30:31	Aditya Raj Gupta:	we are not checking the middle element of the string if it odd
+00:30:31	Aditya Aditya:	ah i see
+00:30:32	Sricharan:	as ifn it is '?' we can replace it with a
+00:30:33	praveen prajapat:	the missdle element can be
+00:30:40	Axel Blaze:	edge case
+00:30:45	Chaitran Nallapu:	A?A
+00:30:45	ashutosh:	even if we wont then also it will work right?
+00:30:46	Ronodeep Das:	handle s the ab?ba
+00:31:01	ashutosh:	even if we wont check middle  then also it will work right?
+00:31:01	Soumodipta Jana:	+1
+00:31:02	Aditya Aditya:	+1
+00:31:02	jai:	while loop
+int i=0, j=n-1;
+    int flag=1;
+    while(i<=j){
+        if(s[i]=='?' && s[j]== '?'){
+            s[i]=s[j]='a';
+        }
+        else if(s[i]=='?' && s[j]!='?') s[i]=s[j];
+        else if(s[i]!='?' && s[j]=='?') s[j]=s[i];
+        else if(s[i]!=s[j]){
+            flag=0;
+            break;
+        }
+        i++; j--;
+    }
+00:31:03	Saumesh Kumar Jena:	+1
+00:31:04	Satyam Kumar Thakur:	+1
+00:31:11	Sucheta Mondal:	+1
+00:31:13	Nimit:	Clear
+00:31:16	Abhimanyu Kumar:	y
+00:31:16	ashutosh:	even if we wont check middle then also it will work right?
+00:31:16	Aayush Jaiswal:	#include <bits/stdc++.h>
+using namespace std;
+#define int long long
+void solve(){
+    string s;
+    cin >>s;
+    for(int i =0; i< s.length()/2; i++){
+        int j = s.length() -i-1;
+        if (s[i] == s[j])continue;
+        else if(s[i] == '?'){
+            if (s[j] == '?') {
+                s[i] = 'a';
+                s[j]= 'a';
+            }
+            else {
+                s[i]=s[j];
+            }
+        }
+        else if (s[j] == '?') {
+            s[j] = s[i];
+        }
+        else {cout << -1;
+            return;
+        }
+    }
+    cout << s;
+}
+signed main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    int t =1;
+    // cin >> t;
+    while(t--){
+        solve() ;      
+    }
+    return 0;
+}
+00:31:21	Lokesh:	Accepted.. while(l<=r){
+if(s[l]=='?' && s[r]=='?'){
+s[l]='a';
+s[r]='a';
+}else if(s[l]=='?'){
+s[l]=s[r];
+}else if(s[r]=='?'){
+s[r]=s[l];
+}else if(s[l]!=s[r]){
+cout<<-1;
+return 0;
+}
+l+=1;
+r-=1;
+}
+cout<<s;
+00:31:30	Nimit:	When Vivek sir will start taking classes?
+00:31:35	praveen prajapat:	sir why signed main is used instead of int main
+00:32:19	Karthikeya Puttagunta:	Where are you taking the class from ?
+00:32:40	Algo Zenith:	https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/B
+00:32:57	Karthikeya Puttagunta:	What abt the follower contest ?
+00:33:13	Adwait Prasad Panda:	done
+00:33:25	Raj Gharat:	done
+00:33:31	ashutosh:	#include<bits/stdc++.h>
+using namespace std;
+
+int main(){
+int n;
+cin>>n;
+int m = n-2;
+if(m>0 && m%2==0) cout<<"YES";
+else cout<<"NO";
+}
+00:33:35	ashutosh:	accepted
+00:33:53	Manish Senapati:	accepted
+00:34:01	Sucheta Mondal:	accepted
+00:34:04	Aditya Aditya:	sum of two even number will be even always hence w has to be even for it to be possible
+00:34:06	Raj Gharat:	Edge case to handle if input is 2 otherwise if input is even then answer will be yes else no including input 2
+00:34:52	Aditya Raj Gupta:	solved - void solve() {    int n;    cin >>n;    if(n>3&&n%2==0){        cout << "YES\n";    }else{        cout << "NO\n";    }}
+00:35:21	Aditya Raj Gupta:	+1
+00:35:21	Chaitran Nallapu:	+1
+00:35:23	ashutosh:	+1
+00:35:23	Pratyaksh Gour:	+1
+00:35:25	Rajkumar KS:	+1
+00:35:26	Sucheta Mondal:	+1
+00:35:28	Aayush Jaiswal:	3
+00:35:56	Aditya Aditya:	ohh
+00:36:32	Satyam Kumar Thakur:	+1
+00:36:32	PRATYUSH PANDEY:	yes
+00:36:32	Raj B:	+1
+00:36:34	Abhimanyu Kumar:	y
+00:36:34	Sucheta Mondal:	+1
+00:36:35	Pratyaksh Gour:	+1
+00:36:36	Chakradhar Maloth:	yes
+00:36:37	Rashmi Sahu:	+1
+00:36:37	Aditya Raj Gupta:	+1
+00:36:52	Saumesh Kumar Jena:	+1
+00:37:42	ashutosh:	check if both sums are equal
+00:37:47	Aditya Aditya:	yea check if sum is equal
+00:38:07	praveen prajapat:	Replying to "yea check if sum i..."
+
+yeah
+00:38:54	Satyam Kumar Thakur:	problem link
+00:38:59	rahul dagar:	fundamental of koko eating bananas(bs on ans)
+00:39:06	Algo Zenith:	https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/C
+00:40:05	Lokesh:	can i say if sum of array a and b are equal, It will transform?
+00:41:27	ashutosh:	Reacted to "can i say if sum o..." with 👍
+00:41:37	Satyam Kumar Thakur:	Reacted to "can i say if sum of array a and b are equal, It will transform?" with 👍
+00:42:07	Raj Gharat:	Reacted to "can i say if sum of ..." with 👍
+00:42:15	Satyam Kumar Thakur:	written , in queue though
+00:42:52	Adwait Prasad Panda:	same
+00:43:10	Aditya Aditya:	Reacted to "can i say if sum o..." with 👍
+00:43:19	ashutosh:	accepted
+00:43:30	Aayush Jaiswal:	que
+00:43:31	Aditya Raj Gupta:	accepted
+00:43:45	Manish Senapati:	accepted
+00:43:50	Sucheta Mondal:	Accepted
+00:43:54	jai:	like, conservation of mass
+00:43:59	Aditya Aditya:	Reacted to "like, conservation..." with 👍
+00:44:00	Satyam Kumar Thakur:	yes
+00:44:01	Lokesh:	YES
+00:44:03	Lalit Gour:	yess accected
+00:44:04	Abhimanyu Kumar:	omg , yeah
+00:44:07	Abhimanyu Kumar:	so silly
+00:44:09	Aditya Aditya:	good analogy
+00:44:10	PRATYUSH PANDEY:	yes🥲
+00:44:33	praveen prajapat:	ok
+00:44:54	Raj Gharat:	link?
+00:45:01	Algo Zenith:	https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/D
+00:45:02	Adwait Prasad Panda:	accepted
+00:45:07	Algo Zenith:	Reacted to "accepted" with 👏
+00:46:02	Mayur Nabha:	#include<bits/stdc++.h>using namespace std;int main() {    ios_base::sync_with_stdio(false);    cin.tie(NULL);    // code     int a,b;    cin >> a >> b;    int years = 0;    while (a <= b) {        a = (3 * a);        b = (2 * b);        years++;    }    cout << years;    return 0;}
+00:46:04	Aditya Raj Gupta:	solved
+00:48:19	Satyam Kumar Thakur:	accepted
+00:48:20	Aayush Jaiswal:	solve
+00:48:33	PRATYUSH PANDEY:	+1
+00:48:38	Lalit Gour:	accepted but cannot we solve it in  constant time ???
+00:48:56	Sucheta Mondal:	accepted
+00:48:59	Lalit Gour:	without loops
+00:49:13	Sucheta Mondal:	Accepted 
+O(logb)
+00:49:55	Sucheta Mondal:	Sir how to optimise it further?
+00:50:02	Lalit Gour:	accepted but cannot we solve it in constant time ??? without loops , some formula based approach ?
+00:50:19	Axel Blaze:	yes maths when 3x becomes greater than 2y
+00:50:19	Vedansh Maheshwari, IIT Roorkee:	I am not able to join discord, if someone found a fix for it, please help
+00:50:28	Yogesh Kawar:	3/2 * x = diff of weighs
+00:50:30	rahul dagar:	b/a
+00:51:27	Lalit Gour:	Reacted to "yes maths when 4x ..." with 👍
+00:52:32	Prakhar Bhargava:	here minimum is not written
+00:52:32	Satyam Kumar Thakur:	+1
+00:52:33	Abhimanyu Kumar:	yes
+00:52:34	Aditya Aditya:	+1
+00:52:41	Abhimanyu Raj Kumar. B (44):	+1
+00:52:44	Guru Jadhav:	bhaiya how to do this in constant
+00:52:44	Sucheta Mondal:	+1
+00:52:47	Aditya Raj Gupta:	+1
+00:52:47	Saumesh Kumar Jena:	+1
+00:52:47	Pratyaksh Gour:	+1
+00:52:49	Sruthi Kanchupati:	+1
+00:54:14	Mani Ratnam:	can it be solved using inequality ? i thought of it but cant reach the implementation part or its not possible ?
+00:55:10	Abhimanyu Raj Kumar. B (44):	+1
+00:55:11	Aayush Jaiswal:	+1
+00:55:11	Satyam Kumar Thakur:	+1
+00:55:12	Aditya Aditya:	+1
+00:55:15	Rashmi Sahu:	+1
+00:55:17	Chaitran Nallapu:	Once again
+00:55:49	Lalit Gour:	no
+00:55:54	Satyam Kumar Thakur:	+1
+00:55:56	Abhimanyu Kumar:	y
+00:56:01	Lokesh:	yes
+00:56:03	praveen prajapat:	+1
+00:56:46	Satyam Kumar Thakur:	yes
+00:59:30	Satyam Kumar Thakur:	+1
+00:59:31	Aditya Aditya:	yes
+00:59:32	Chaitran Nallapu:	+1
+00:59:33	Aditya Raj Gupta:	+1
+00:59:33	Lalit Gour:	link
+00:59:39	Abhimanyu Kumar:	waht does adhoc means
+00:59:39	Sucheta Mondal:	+1
+00:59:41	Utkarsh Bhardwaj:	+1
+00:59:56	Abhimanyu Kumar:	qeustion link
+01:00:03	Algo Zenith:	https://leetcode.com/problems/gas-station/description/
+01:00:09	Utkarsh Bhardwaj:	okk
+01:00:47	Aditya Raj Gupta:	done already
+01:00:47	Abhimanyu Kumar:	ok
+01:00:58	Ronodeep Das:	greedy problem
+01:01:13	Sucheta Mondal:	greedy
+01:01:51	Guru Jadhav:	but the movement we get a station where gas >= required for next is that a safe choice ?
+01:02:51	Ronodeep Das:	sorting gas station based on required gasses then subtracting accordingly will it work
+01:04:14	Sucheta Mondal:	Done
+
+O(n)
+01:04:48	Guru Jadhav:	can we do something like prefix sum  ?for each index check the cost and gas( the left cost and right cost) ?
+01:04:51	Aditya Aditya:	hmmm cant think
+01:05:14	Aditya Raj Gupta:	just greedily calculate curr cost and the total cost
+01:05:31	Sricharan:	sir is it two pointer
+01:05:48	Guru Jadhav:	yeah because with prefix sum we will loose information -> some index might contribute more but the intermediate steps might has less gas to reach next station
+01:05:58	Lokesh:	I have no idea.☹️
+01:06:03	Aditya Aditya:	same no idea
+01:07:22	Aditya Aditya:	n2
+01:07:26	venkatesh varikuti:	n^2
+01:07:27	Lalit Gour:	n^2
+01:07:28	Aditya Raj Gupta:	N^2
+01:07:28	PRATYUSH PANDEY:	n2
+01:07:29	Abhimanyu Raj Kumar. B (44):	n2
+01:07:32	Manish Senapati:	O(n^2)
+01:09:18	ARIJIT DHARA:	no
+01:09:18	Lalit Gour:	No
+01:09:18	Harshit Arya:	nope
+01:09:19	Aditya Aditya:	no
+01:09:19	venkatesh varikuti:	No
+01:09:20	Satyam Kumar Thakur:	no
+01:09:20	PRATYUSH PANDEY:	no
+01:09:26	Rashmi Sahu:	no
+01:09:30	Abhimanyu Kumar:	no
+01:09:35	Manish Senapati:	no
+01:09:59	Aditya Raj Gupta:	My solution - https://leetcode.com/problems/gas-station/solutions/8644651/on-time-o1-space-single-pass-greedy-defi-agei/
+01:10:03	ARIJIT DHARA:	yes
+01:10:04	venkatesh varikuti:	Yes
+01:10:04	PRATYUSH PANDEY:	yes
+01:10:06	Savya Raj:	yes
+01:10:08	Manish Senapati:	yes
+01:10:28	Satyam Kumar Thakur:	yes
+01:10:35	PRATYUSH PANDEY:	yes
+01:11:27	Sricharan:	you make your starting station one station backwards inorder to meet the gas requiremewnt
+01:11:54	Sricharan:	yes
+01:11:56	ARIJIT DHARA:	yes
+01:11:58	venkatesh varikuti:	Yes
+01:12:00	Satyam Kumar Thakur:	+1
+01:12:01	Aditya Raj Gupta:	yes
+01:12:06	Sucheta Mondal:	Yes
+01:12:18	Sricharan:	yes
+01:12:18	ARIJIT DHARA:	yes
+01:12:19	Satyam Kumar Thakur:	yes
+01:12:26	rahul dagar:	we always have to go sequential...no need to start wid B or C
+01:12:26	Sucheta Mondal:	yes
+01:12:28	Lokesh:	if we can reach a from d, d is the starting point?
+01:12:38	Rashmi Sahu:	bo
+01:12:39	Aditya Aditya:	no
+01:12:39	Satyam Kumar Thakur:	no
+01:12:40	ARIJIT DHARA:	no
+01:12:40	Rashmi Sahu:	no
+01:12:41	Lokesh:	no
+01:12:48	Lokesh:	we cant reach d frm c
+01:12:55	Vikash Raj:	again we will not reach
+01:12:57	Prakhar Bhargava:	becoz fuel will be less
+01:12:57	Lalit Gour:	fail at d
+01:12:58	Satyam Kumar Thakur:	cuz fuel will be over in between
+01:12:59	rahul dagar:	bcz they already failed
+01:13:00	Harshit Arya:	accumalted sfuel will be less
+01:13:01	venkatesh varikuti:	A+B+C <D
+B+C <D
+01:13:04	Prakhar Bhargava:	becoz fuel will be less
+01:13:45	Sricharan:	sir it doesn't make sense as after each station we have >=0 gas so even if we start from B or C still it would result in the same result that we wont be able to travel from b to c
+01:14:01	PRATYUSH PANDEY:	yes
+01:14:02	venkatesh varikuti:	Yes
+01:14:02	Lalit Gour:	no
+01:14:05	Lalit Gour:	yess
+01:14:11	Aditya Raj Gupta:	yes
+01:14:16	Sucheta Mondal:	Yes
+01:14:16	Chaitran Nallapu:	No
+01:14:18	Sricharan:	can wer like, make your starting station one station backwards inorder to meet the gas requiremewnt
+01:14:18	Manish Senapati:	yes
+01:14:35	balda naresh:	Is it a doubt /assignment session as I joined now??
+01:14:42	Aditya Aditya:	Replying to "Is it a doubt /ass..."
+
+no
+01:14:47	Lokesh:	no
+01:14:54	venkatesh varikuti:	no
+01:14:59	Aditya Raj Gupta:	no
+01:15:00	Satyam Kumar Thakur:	no
+01:15:01	Sricharan:	no
+01:15:01	Chaitran Nallapu:	np
+01:15:02	PRATYUSH PANDEY:	no
+01:15:02	Lokesh:	no way
+01:15:07	Manish Senapati:	no
+01:15:07	Aditya Aditya:	oh i see
+01:16:02	rahul dagar:	elimination by selec
+01:16:21	Lalit Gour:	yess
+01:16:23	Harshit Arya:	yess
+01:16:23	Satyam Kumar Thakur:	yes
+01:16:24	Sucheta Mondal:	+1
+01:17:10	Aditya Aditya:	yes
+01:17:11	Satyam Kumar Thakur:	yes
+01:18:46	Aditya Raj Gupta:	+1
+01:18:48	Guru Jadhav:	but
+01:18:49	Sucheta Mondal:	Yes
+01:18:49	Lokesh:	+1
+01:18:50	Chaitran Nallapu:	+1
+01:18:52	ashutosh:	yes
+01:18:52	Chaitran Nallapu:	yes
+01:18:53	Aayush Jaiswal:	yes
+01:18:56	Savya Raj:	Dry run
+01:18:58	Aditya Aditya:	dry run
+01:18:59	Harshit Arya:	dry run
+01:18:59	Sonakshi Chowgule:	dry run
+01:18:59	ashutosh:	dryrun
+01:19:00	Aayush Jaiswal:	dry run
+01:19:00	Chandrika:	Dry run
+01:19:01	Manish Senapati:	dry run
+01:19:02	ABVIPSHA PRIYADARSHINI:	Dry run
+01:19:03	Rashmi Sahu:	codryrun
+01:19:03	Chaitran Nallapu:	Dry run
+01:19:04	Satyam Kumar Thakur:	how does this ensure the successful return journey also?
+01:19:05	Sucheta Mondal:	Dry run
+01:19:06	Raghav Agarwal:	why currFuel += gas[I]-cost[I]
+01:19:23	jai:	didnt get the intuitoon on: if total fuel >= total cost there has to be a solution
+01:19:26	Guru Jadhav:	but this is, non intuitive
+01:20:35	Satyam Kumar Thakur:	+1
+01:20:36	Aditya Aditya:	y
+01:21:25	Savya Raj:	Won’t the total fuel start from 2 rather than 3 ?
+01:21:32	Aditya Aditya:	same doubt
+01:21:38	Savya Raj:	Like 0 + 2
+01:21:47	Savya Raj:	You did 1 + 2 = 3
+01:21:54	Aditya Aditya:	like why we not reseting the totalfuel and cost as well
+01:22:15	Guru Jadhav:	bhaiya but this is good when  you explain, but on my own not good, mean it's obvious when your showing the math dry run, but can't think of it on my own
+01:22:32	Aditya Aditya:	yes im feeling like im missing some edge
+01:22:33	Satyam Kumar Thakur:	gotcha
+01:22:34	Savya Raj:	Got it
+01:23:02	Savya Raj:	Understood
+01:24:57	Satyam Kumar Thakur:	+1
+01:25:04	Savya Raj:	Yes sir
+01:25:07	Savya Raj:	+1
+01:25:07	Aayush Jaiswal:	+1
+01:25:08	Aditya Aditya:	yes
+01:25:10	Sonakshi Chowgule:	yes
+01:25:13	Kanishka Patil:	+1
+01:25:28	rahul dagar:	Can we perform the summation first to eliminate some invalid solutions early?
+01:26:29	ashutosh:	can you explain the prefix approach as well ?
+01:26:36	Satyam Kumar Thakur:	yes
+01:26:43	Satyam Kumar Thakur:	+1
+01:26:43	venkatesh varikuti:	+1
+01:26:43	Guru Jadhav:	bhaiya but this is good when  you explain, but on my own not good, mean it's obvious when your showing the math dry run, but can't think of it on my own
+01:26:44	PRATYUSH PANDEY:	+1
+01:26:44	Savya Raj:	+1
+01:26:48	Bhavi Rai:	+1
+01:26:49	jai:	didnt get this if total gas >= total cost , ther would be a guarantted sol,
+01:26:50	ashutosh:	can you explain the prefix approach as well ?
+01:26:50	Rashmi Sahu:	+1
+01:26:55	Aditya Aditya:	Reacted to "didnt get this if ..." with 👍
+01:27:44	praveen prajapat:	sir i didnt understand why we did not check after 4th index
+01:28:02	Chaitran Nallapu:	+ve vale
+01:28:07	Aditya Aditya:	yea will spend some time on this after class
+01:28:18	praveen prajapat:	ok sir
+01:28:48	Aditya Aditya:	bhaiya was this intutive to you when u first encountered this?
+01:28:52	Geet Madhyam:	Thats a great line sir 🫡. I"f u getn 100% then u already know it”
+01:28:56	jai:	makes sense
+01:29:11	Prakhar Bhargava:	It can even be proved that if current fuel is positive and total_fuel>=total_cost rest part need not be checked
+01:29:15	rahul dagar:	Sir, when approaching an unfamiliar problem, should we first eliminate invalid possibilities or directly look for a valid solution?
+01:29:19	Guru Jadhav:	ok sir, but still not sure what to saylets go with the flow
+01:29:19	ashutosh:	can you explain the prefix approach as well  for this question?
+01:29:41	Prakhar Bhargava:	exactly
+01:30:06	Lokesh:	+1
+01:30:06	praveen prajapat:	understood sir
+01:30:16	ashutosh:	ok
+01:30:22	Lokesh:	Aaqib, is gas station greedy or adhoc? whats adhoc?
+01:30:43	Lokesh:	Ohh
+01:31:01	Algo Zenith:	https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/E
+01:31:43	Sricharan:	Sir for this question when you start calculating from index 0 and hit a place where there is not enough gas can we move the station backwards and continue till the point we accumulate enough gas to continue through ?
+01:31:50	Sricharan:	I mean for the prev question
+01:32:31	Sricharan:	Sure sir
+01:33:22	Soham Mannurkar:	Reacted to "didnt get this if ..." with 🎉
+01:33:41	Geet Madhyam:	Sir how much to give to a problem before proceeding to hints or solution. Just so that I dont waste time.
+01:33:44	rahul dagar:	q-p>=2 do ++
+01:34:01	Geet Madhyam:	Got it sir
+01:34:06	Lalit Gour:	accepted
+01:34:30	Guru Jadhav:	while taking input we can check q[i] - p[i] >= 2, then count++ else ignore
+01:35:00	Satyam Kumar Thakur:	accepted
+01:35:41	Chaitran Nallapu:	PI+2<=QI
+01:35:48	Satyam Kumar Thakur:	+1
+01:35:51	ashutosh:	+1
+01:35:51	Abhimanyu Kumar:	y
+01:35:52	Lokesh:	+!
+01:36:00	Chaitran Nallapu:	+1
+01:36:19	Algo Zenith:	https://codeforces.com/group/MWSDmqGsZm/contest/223206/problem/F
+01:38:49	Guru Jadhav:	every odd row is all . (and # at end) with alternating from start to end to end to start and even rows are #
+01:38:53	Aditya Raj Gupta:	solved
+01:39:14	rahul dagar:	checking rows even or odd , n in even there r two conds
+01:39:50	Guru Jadhav:	++
+01:39:50	Lokesh:	+1
+01:39:55	Aditya Raj Gupta:	all even rows # and odd row with rem 1 last elemet # else rem 3 1st element hash rest all .
+01:39:56	rahul dagar:	i%4==2 n i%4==0
+01:39:56	Satyam Kumar Thakur:	+1
+01:40:01	Piyush Verma:	+1
+01:40:21	rahul dagar:	i%4==0
+01:41:24	Satyam Kumar Thakur:	yes
+01:41:25	Vikash Raj:	yes
+01:41:27	Chaitran Nallapu:	+1
+01:41:27	Vikash Raj:	+1
+01:41:27	Savya Raj:	yes
+01:41:28	Gulshan Mehra:	+1
+01:41:29	ashutosh:	+1
+01:41:29	Savya Raj:	+1
+01:41:29	Aditya Aditya:	+1
+01:41:30	Rashmi Sahu:	+1
+01:41:31	Coding World:	yes
+01:41:32	Abhimanyu Kumar:	y
+01:41:33	Aditya Raj Gupta:	+1
+01:41:33	Madaka Venkata Vignan:	+1
+01:41:34	Piyush Verma:	no
+01:41:34	Chinmay bhardwaj:	+1

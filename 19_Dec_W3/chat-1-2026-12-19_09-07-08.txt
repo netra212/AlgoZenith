@@ -1,0 +1,1084 @@
+00:06:06	Nitesh Patel:	?
+00:06:14	balda naresh:	could u give the topics and order we cover in dsa
+00:07:35	Priyanshu Jain:	+1
+00:07:35	rahul dagar:	avoiding cycles
+00:07:36	ashutosh:	yes
+00:07:37	Pratyaksh Gour:	+1
+00:07:38	Mohan:	s
+00:07:41	Satyam Kumar Thakur:	+1
+00:07:53	Sayak Saha:	overflow
+00:08:00	balda naresh:	if number out of range
+00:08:17	Mohan:	division over mulitplication
+00:08:21	Abhimanyu Raj Kumar:	10 9
+00:08:22	ashutosh:	2^31-1
+00:08:22	Aditya Srivastava:	1e8
+00:08:23	Sayak Saha:	2*109
+00:08:24	Nitesh Patel:	2^31+7
+00:08:26	Aditya Raj Gupta:	2*10^9
+00:08:26	Shreh:	10e9
+00:08:32	Nitesh Patel:	2^61-1
+00:08:33	Aditya Raj Gupta:	10^18
+00:08:33	Shobhit Jain:	10^18
+00:08:34	Satyam Kumar Thakur:	10 power 18
+00:08:34	Gulshan Mehra:	10 18
+00:08:34	ashutosh:	1e18
+00:08:34	balda naresh:	10 pow 18
+00:08:34	Shreh:	10e18
+00:08:35	Samyak Gupta:	2*63 - 1
+00:08:35	Guru Jadhav:	3*10^18
+00:08:36	Mohan:	10^18
+00:08:39	Pratyaksh Gour:	10e19
+00:08:41	Abhimanyu Raj Kumar:	10pow18
+00:08:44	Nitesh Patel:	2^63-1
+00:08:47	Samyak Gupta:	Replying to "2*63 - 1"
+
+2^63 - 1
+00:11:07	ashutosh:	+1
+00:11:07	Abhimanyu Raj Kumar:	+1
+00:11:07	Satyam Kumar Thakur:	+1
+00:11:08	Ronodeep Das:	+1
+00:11:08	Guru Jadhav:	+1
+00:11:08	Samyak Gupta:	+1
+00:11:08	Pratyaksh Gour:	+1
+00:11:10	Shreh:	+1
+00:11:10	Aditya Srivastava:	+1
+00:11:10	Zaratsu:	me
+00:11:10	Aditya Raj Gupta:	+1
+00:11:11	Nikhil Athikari:	+1
+00:11:11	Rashmi Sahu:	+1
+00:11:12	Aditya Srivastava:	+1
+00:11:12	Harshit Arya:	+1
+00:11:13	Sayak Saha:	+1
+00:11:13	Sathya:	-1
+00:11:14	Nevil Jeesan:	+1
+00:11:14	Altaf:	+1
+00:11:14	Sonakshi Chowgule:	+1
+00:11:15	Priyanshu Jain:	+1
+00:11:15	Sneha Makharia:	+1
+00:11:15	Vinod Munjal:	+10
+00:11:15	Piyush Verma:	-1
+00:11:15	Suvarna Rambala:	-1
+00:11:16	Omkar:	+1
+00:11:16	Sourav:	-1
+00:11:17	rahul dagar:	-1
+00:11:17	Kumar Shubh:	-1
+00:11:17	Tanush Nanawati:	+1
+00:11:18	Mohan:	mostly dp problems
+00:11:18	Kumar Shubh:	-1
+00:11:18	imran sah:	-1
+00:11:19	19BTRIS029 PRATYUSH PANDEY:	-1
+00:11:19	Kumar Shubh:	-1
+00:11:20	vijay purohit:	leetcode contest m ek milta hiu h
+00:11:20	Kumar Shubh:	-1
+00:11:21	Kumar Shubh:	-1
+00:11:21	Aditya Raj Gupta:	+1
+00:11:22	Kumar Shubh:	-1
+00:11:22	Prudhvi Manvith:	-1
+00:11:25	Raj B:	-1
+00:11:28	Aditya Raj Gupta:	most lc 4th ques
+00:11:36	Raju Gouda:	why only that prime number, why not other number
+00:11:38	Nevil Jeesan:	its a prime number
+00:11:38	Sourav:	why
+00:11:43	Guru Jadhav:	prime
+00:11:51	Priyanshu Jain:	nearest prime to int  limit
+00:11:52	Nevil Jeesan:	pretty huge so we can find inverse and all
+00:11:52	Soumodipta Jana:	largest prime in int range
+00:11:57	rahul dagar:	limit
+00:11:57	Priyanshu Jain:	inverse
+00:12:09	Pratyaksh Gour:	distinct values
+00:12:09	Nihal Jain:	prime no 
+almost half of int
+00:12:13	jai:	so that very few collisions happen
+00:12:27	Pratyaksh Gour:	distinct values
+00:12:29	Vinod Munjal:	yes
+00:12:29	Guru Jadhav:	+1
+00:12:29	Priyanshu Jain:	yes
+00:12:29	Aditya Raj Gupta:	+1
+00:12:29	Abhimanyu Raj Kumar:	+1
+00:12:30	Suvarna Rambala:	yes
+00:12:30	Samyak Gupta:	+1
+00:12:31	Satyam Kumar Thakur:	+1
+00:12:32	Mohan:	yes
+00:12:32	vijay purohit:	+1
+00:13:49	Vinod Munjal:	why it must be prime
+00:13:51	balda naresh:	why primes are working
+00:15:18	rahul dagar:	we can make formulas from diff type of nums lyk fac or fib or etc...but wt abt prime nums??
+00:15:55	Guru Jadhav:	cyclic behaviour
+00:15:59	Satyam Kumar Thakur:	+1
+00:16:00	Mohan:	1
+00:16:08	Sourav:	1
+00:16:14	Gulshan Mehra:	+1
+00:16:55	Pratyaksh Gour:	0 to n-1 range for modulo
+00:17:17	Mohan:	-9
+00:17:17	Gulshan Mehra:	1
+00:17:17	Aditya Srivastava:	1
+00:17:17	Samyak Gupta:	1
+00:17:17	Nikhil Athikari:	1
+00:17:17	Aditya Raj Gupta:	1
+00:17:18	Abhimanyu Raj Kumar:	1
+00:17:18	Satyam Kumar Thakur:	1
+00:17:18	Aditya Srivastava:	1
+00:17:20	Aditya Raj Gupta:	1
+00:17:20	Suvarna Rambala:	1
+00:17:20	vijay purohit:	1
+00:17:20	Sourav:	1
+00:17:23	Nitesh Patel:	4
+00:17:23	Harshit Arya:	1
+00:17:24	Mohan:	-9
+00:17:26	Nihal Jain:	1
+00:17:27	Manish Senapati:	-9
+00:17:30	ashutosh:	1
+00:17:36	Prudhvi Manvith:	1
+00:17:48	Zaratsu:	4
+00:18:00	Aditya Raj Gupta:	1
+00:18:01	Aditya Srivastava:	1
+00:18:01	Nikhil Athikari:	1
+00:18:02	Mohan:	-9
+00:18:06	Manish Senapati:	-9
+00:18:10	Shubhranshu Majumdar:	1
+00:18:18	Mohan:	:(
+00:18:21	Sayak Saha:	yes
+00:18:24	Nitesh Patel:	+1
+00:18:24	Aditya Srivastava:	no
+00:18:29	Sourav:	no
+00:18:29	Guru Jadhav:	c++
+00:18:30	vijay purohit:	kese
+00:18:38	Aditya Raj Gupta:	1
+00:18:38	Nitesh Patel:	its 4 here
+00:18:40	Priyanshu Jain:	1
+00:18:42	Sourav:	1
+00:18:42	Chada Praneeth:	1
+00:18:56	Nitesh Patel:	how?
+00:18:58	Satyam Kumar Thakur:	(-9%5+5)%5
+00:18:58	Chinmay bhardwaj:	how
+00:19:14	Mohan:	python handles
+(-9%5+5)%5
+00:19:31	Shreh:	what would be -9 % -5
+00:19:35	Pratyaksh Gour:	truncate and floor
+00:20:21	Mohan:	In Java?
+00:21:12	rahul dagar:	never be 0,less than that num, avoid cycles,printing cycles etcetc
+00:21:32	Aditya Srivastava:	Then what’s the correct ans for this 1 or -4?
+00:21:37	Mayank Jain:	how is module for negative numbers calculated?
+00:22:39	Satyam Kumar Thakur:	Replying to "how is module for negative numbers calculated?"
+
+if(a<0): (a%n+n)%n
+00:22:39	Mayank Jain:	1
+00:22:40	Aditya Raj Gupta:	+1
+00:22:40	Guru Jadhav:	+1
+00:22:40	ashutosh:	yes
+00:22:42	Samyak Gupta:	+1
+00:22:44	Satyam Kumar Thakur:	+1
+00:22:44	Abhimanyu Raj Kumar:	+1
+00:22:45	Raj B:	+1
+00:22:50	Vinod Munjal:	it will overflow
+00:22:52	Aditya Srivastava:	overflow
+00:22:56	Rashmi Sahu:	overflow
+00:23:00	Aditya Raj Gupta:	overflow
+00:23:16	Aditya Raj Gupta:	cant we do (a%mod)*(b*mod)
+00:23:19	Sourav:	a % mod * b % mod
+00:23:20	vijay purohit:	is it good to define int as long long always?
+00:23:22	Aditya Raj Gupta:	cant we do (a%mod)*(b*mod)
+00:23:42	Mayank Jain:	10^9 * 10^9 is still overflow
+00:23:55	Samyak Gupta:	((a % m)*(b % m))%m
+00:23:56	Harshit Arya:	coz what if it a and b just less than mod
+00:24:03	Nitesh Patel:	+!
+00:24:07	rahul dagar:	a have to long long
+00:24:09	Nihal Jain:	+1
+00:24:18	Piyush Verma:	LL
+00:24:20	Sourav:	+1
+00:24:26	Vinod Munjal:	+1
+00:24:27	Mohan:	cast to long when calculate
+00:24:46	Nitesh Patel:	__int128 in C++
+00:24:53	Guru Jadhav:	bhaiya what if we the product is > 10^18
+00:25:26	Mayank Jain:	#define int long long
+00:25:30	Guru Jadhav:	#define ll long long
+00:25:50	vijay purohit:	is it ohk everytime?
+00:25:51	Guru Jadhav:	+1
+00:25:52	Mohan:	it will take 8 byte memory, isn't it?
+00:25:53	Satyam Kumar Thakur:	+1
+00:25:54	Sayak Saha:	+1
+00:25:55	Shubham Dalvi:	yes
+00:26:01	Samyak Gupta:	+1
+00:26:05	vijay purohit:	+1
+00:26:07	Rashmi Sahu:	+1
+00:26:08	Nihal Jain:	+1
+00:26:10	Pratyaksh Gour:	+1
+00:26:12	Mayank Jain:	bro casually dropped some chemistry
+00:26:17	Harshit Arya:	wow chemical kinetics haha
+00:26:29	Sayak Saha:	reagent heard after long time
+00:26:31	Piyush Verma:	Reacted to "wow chemical kinetics haha" with 😀
+00:26:45	Guru Jadhav:	jaduuu
+00:26:47	Nitesh Patel:	what if  a*b > LONG_MAX
+00:26:56	Mayank Jain:	trynna disrupt the entropy
+00:27:17	Aditya Raj Gupta:	need to take input as ll
+00:27:39	Mayank Jain:	how does doing mod preserve the value and not cause incorrect calculations?
+00:28:03	rahul dagar:	it is abt limititations
+00:28:15	Mohan:	+1
+00:28:19	Guru Jadhav:	and the mod is such big that we will have unique remaidners
+00:28:23	Mayank Jain:	oh got it!!
+00:29:04	Guru Jadhav:	+1
+00:29:04	Satyam Kumar Thakur:	+1
+00:29:06	Shubham Dalvi:	+1
+00:29:07	Sayak Saha:	+1
+00:29:07	vijay purohit:	+1
+00:29:10	Vinod Munjal:	but if question is asking for mod of a*b how it is equal to
+00:29:20	Vinod Munjal:	+1
+00:29:36	Guru Jadhav:	+1
+00:29:36	Mohan:	+1
+00:29:36	Abhimanyu Raj Kumar:	+1
+00:29:36	Mayank Jain:	yes
+00:29:39	Pratyaksh Gour:	+1
+00:29:39	vijay purohit:	+1
+00:29:43	Divya Pratap:	+1
+00:29:44	Suvarna Rambala:	+1
+00:29:46	Nihal Jain:	+1
+00:30:28	Sayak Saha:	+1
+00:30:28	Abhimanyu Raj Kumar:	+1
+00:30:29	Satyam Kumar Thakur:	yes
+00:30:30	Mohan:	1
+00:30:30	Samyak Gupta:	+1
+00:30:30	Guru Jadhav:	+1
+00:31:47	Guru Jadhav:	bhaiya should we ever use __int128 ?
+00:31:59	Guru Jadhav:	ok
+00:32:06	Piyush Verma:	THE FIRST RULE IS VALID ONLY FOR LESS THAN or EQUAL TO 1e18
+00:32:36	Pratyaksh Gour:	+1
+00:32:37	Abhimanyu Raj Kumar:	+1
+00:32:42	Suvarna Rambala:	+1
+00:33:01	Vinod Munjal:	why replacing intermadite values by their mod is still preserving the final value
+00:33:19	Mohan:	+1
+00:33:20	Satyam Kumar Thakur:	+1
+00:33:22	ashutosh:	yes
+00:33:24	Chandrika:	+1
+00:33:25	Piyush Verma:	+1
+00:33:27	rahul dagar:	bcs of ratio
+00:33:37	Prakhar Bhargava:	mod preserves multiplication
+00:33:53	Shubhranshu Majumdar:	take a=p*mod+r
+00:33:57	Shubhranshu Majumdar:	\and multiply
+00:34:10	Aditya Raj Gupta:	distributive property
+00:34:18	Piyush Verma:	Reacted to "distributive property" with ➕
+00:34:30	Soumodipta Jana:	Reacted to "take a=p*mod+r" with 👍
+00:34:36	Prakhar Bhargava:	Euclid's division lemma
+00:34:39	Shubhranshu Majumdar:	Reacted to "take a=p*mod+r" with 👍
+00:34:57	Guru Jadhav:	+1
+00:34:58	Prakhar Bhargava:	yes
+00:34:58	Satyam Kumar Thakur:	+1
+00:34:59	Sayak Saha:	+1
+00:34:59	Samyak Gupta:	+1
+00:35:02	Zaratsu:	+1
+00:35:02	Shubhranshu Majumdar:	=1
+00:35:03	Nihal Jain:	yes
+00:35:05	Rashmi Sahu:	+1
+00:35:51	Vinod Munjal:	+1
+00:36:09	Aditya Raj Gupta:	is it also applicable for division as well ?
+00:36:26	Mohan:	could you explain last part once again?
+00:36:28	Mayank Jain:	didnt understand
+00:36:33	Aditya Raj Gupta:	so mod follow distributive property
+00:37:35	Sayak Saha:	+1
+00:37:36	Aditya Raj Gupta:	+1
+00:37:36	Piyush Verma:	+1
+00:37:37	Samyak Gupta:	+1
+00:37:37	Guru Jadhav:	++
+00:37:37	Mohan:	+1
+00:37:38	Satyam Kumar Thakur:	+1
+00:37:39	ashutosh:	+1
+00:37:43	Shubham Dalvi:	Why we take mod twice even after taking mod of individual elements?
+00:38:04	Shubham Dalvi:	Okay got it
+00:38:34	vijay purohit:	long long overflow na ho
+00:38:36	Prakhar Bhargava:	mathematically mod values are positive. [0,m-1] but mod values negative need to be handled separately?
+00:38:52	Guru Jadhav:	so for every step where we do +-* put a mod
+00:38:52	Piyush Verma:	+1
+00:38:53	Pratyaksh Gour:	+1
+00:38:59	Mohan:	+1
+00:39:04	Tanush Nanawati:	+1
+00:39:06	Shubham Dalvi:	Yes all clear, thanks for the explanation!
+00:39:06	Samyak Gupta:	+1
+00:39:09	Harshit Arya:	clear
+00:39:13	Rashmi Sahu:	+1
+00:39:33	vijay purohit:	assignemet week 1 me ke overflow ka que tha vha mod use hua tha
+00:39:36	Guru Jadhav:	++
+00:39:46	Chinmay bhardwaj:	in java we don't have    define int long long   so if question comes  we have to initialise variables with long only that is the only solution  right?
+00:40:00	Mayank Jain:	BigInt
+00:40:10	Chinmay bhardwaj:	ok got it
+00:40:12	Chada Praneeth:	in java just long is enough
+00:40:12	Mohan:	yes
+00:40:40	Guru Jadhav:	++
+00:40:41	vijay purohit:	+1
+00:40:42	Rashmi Sahu:	+1
+00:40:46	Sayak Saha:	Replying to "in java we don't have    define int long long   so if question comes  we have to initialise variables with long only that is the only solution  right?"
+
+long is there
+00:40:49	Aditya Raj Gupta:	+1
+00:40:51	Swarnadip Kar:	Cpp is better actually I think - array indices dont support long in java- so we have manually check and change - Big problem 🙁
+00:40:53	Satyam Kumar Thakur:	1
+00:40:53	Pratyaksh Gour:	+1
+00:40:54	Vinod Munjal:	+101
+00:40:55	Raj B:	+1
+00:41:11	Mohan:	Reacted to "Cpp is better actu..." with 😮
+00:41:34	Mohan:	+1
+00:41:35	venkatesh varikuti:	+1
+00:41:37	Guru Jadhav:	++
+00:42:02	Aditya Srivastava:	Instead of ++ just do+2 for the loop
+00:42:08	Sayak Saha:	Reacted to "Instead of ++ just do+2 for the loop" with 👍
+00:42:13	Mohan:	seperate by %2 then product the values and mod
+00:42:15	balda naresh:	input %2 ==0
+00:42:25	Nitesh Patel:	2 variable odd and even and at every odd idx update odd *= arr[i] and even *= arr[i]
+00:42:30	ashutosh:	Reacted to "seperate by %2 the..." with 👍
+00:42:32	Vinod Munjal:	we will take mod at every step
+00:42:50	Nitesh Patel:	so mod even%=mod ; odd %= mod;
+00:42:52	Mayank Jain:	but here product value is asked - how doing mod will preserve the original value?
+00:43:22	Nitesh Patel:	Replying to "but here product value is asked - how doing mod will preserve the original value?"
+
+you need to create and manage BigIntegers
+00:43:47	Sourav:	even
+00:43:47	venkatesh varikuti:	Even
+00:43:47	Nitesh Patel:	even
+00:43:50	Nitesh Patel:	even
+00:43:57	Sourav:	+1
+00:44:11	Guru Jadhav:	bhaiya but mod nahi kiya
+00:44:12	Raju Gouda:	for loop we can do i+2
+00:44:13	ashutosh:	odd = odd*arr[i] % mod
+00:44:28	Shubhranshu Majumdar:	h,mm got it
+00:44:34	Rashmi Sahu:	even *= arr[i]%mod;
+00:44:39	Harshit Arya:	where is mod
+00:44:52	Guru Jadhav:	++
+00:44:54	Sourav:	+1
+00:44:55	Sayak Saha:	+1
+00:44:55	ashutosh:	+1
+00:44:57	venkatesh varikuti:	+1
+00:44:58	Rashmi Sahu:	+1
+00:45:00	Satyam Kumar Thakur:	+1
+00:45:21	Aditya Raj Gupta:	+1
+00:45:21	vijay purohit:	clear
+00:45:21	Mohan:	1
+00:45:22	Nitesh Patel:	+1
+00:45:22	Mayank Jain:	what if even*=arr[i]; even%mod;
+00:45:25	Pratyaksh Gour:	+1
+00:45:25	Piyush Verma:	+1
+00:45:27	19BTRIS029 PRATYUSH PANDEY:	+1
+00:45:34	Prudhvi Manvith:	+1
+00:45:53	balda naresh:	Replying to "what if even*=arr[i]; even%mod;"
+
+leads to overflow
+00:45:54	Mayank Jain:	oh bhai maza aagya
+00:45:57	Piyush Verma:	+1
+00:45:58	ashutosh:	yes
+00:45:58	Aditya Raj Gupta:	+1
+00:46:01	vijay purohit:	yup
+00:46:04	vijay purohit:	+1
+00:46:13	venkatesh varikuti:	+1
+00:46:14	Rashmi Sahu:	what is even *=arr[i]%mod
+00:46:46	Sayak Saha:	+1
+00:46:48	Mayank Jain:	#define false true
+00:46:48	Nitesh Patel:	error if using namespace std;
+00:46:50	Soumodipta Jana:	nce
+00:46:57	Chinmay bhardwaj:	so in the questions we have to figure it ourselves  whether we have to use rules &  10^9+7   by seeing the constraints  but sometimes question explicitly says use mod
+00:47:09	19BTRIS029 PRATYUSH PANDEY:	😂
+00:47:22	Chinmay bhardwaj:	ok
+00:47:26	Harshit Arya:	in last line we don't need mod at last or do we
+00:47:29	vijay purohit:	+1
+00:47:29	Sneha Makharia:	yes
+00:47:30	Nitesh Patel:	+!
+00:47:30	Pratyaksh Gour:	+1
+00:47:30	ashutosh:	+1
+00:47:31	Piyush Verma:	+1
+00:47:31	Satyam Kumar Thakur:	+1
+00:47:32	Chada Praneeth:	yes
+00:47:32	Tanush Nanawati:	+1
+00:47:33	Chandrika:	+1
+00:47:39	19BTRIS029 PRATYUSH PANDEY:	+1
+00:47:40	Rashmi Sahu:	+1
+00:47:41	Mohan:	+1
+00:48:06	Shreh:	got it
+00:48:27	ashutosh:	yes
+00:48:27	Nitesh Patel:	yes
+00:48:28	Sayak Saha:	+1
+00:48:28	Aditya Raj Gupta:	+1
+00:48:28	Guru Jadhav:	++
+00:48:28	Satyam Kumar Thakur:	+1
+00:48:29	Nitesh Patel:	+1
+00:48:29	Rashmi Sahu:	+1
+00:48:29	Shreh:	yes
+00:48:29	Piyush Verma:	y
+00:48:29	Sneha Makharia:	yes
+00:48:30	ashutosh:	power
+00:48:30	Tanush Nanawati:	+1
+00:48:30	Samyak Gupta:	+1
+00:48:30	Mohan:	s
+00:48:31	Divya Pratap:	power
+00:48:31	Shubham Dalvi:	yes
+00:48:31	Raju Gouda:	power
+00:48:31	Aditya Srivastava:	yes
+00:48:31	Raj B:	+1
+00:48:32	Shubhranshu Majumdar:	yes
+00:48:34	Prudhvi Manvith:	+1\
+00:48:34	19BTRIS029 PRATYUSH PANDEY:	Yes
+00:48:36	Sourav:	power of
+00:48:36	Madaka Venkata Vignan:	yes
+00:48:38	Mayank Jain:	lmao
+00:48:39	vijay purohit:	yes
+00:48:40	Sayak Saha:	why
+00:48:40	Harshit Arya:	pow(base,exp)
+00:48:44	vijay purohit:	python m
+00:48:45	Nitesh Patel:	why?
+00:48:49	Sourav:	pow(x,2 )
+00:48:49	Mohan:	;)
+00:49:06	balda naresh:	so do we need to use mod  when the constarin 10 pow 9 or only when they ask to do ??
+00:49:14	Aditya Raj Gupta:	binary exponentiation pow fxn
+00:49:17	vijay purohit:	29?
+00:49:25	Nihal Jain:	24
+00:50:10	Nitesh Patel:	Si
+00:50:10	ashutosh:	+1
+00:50:10	Guru Jadhav:	++
+00:50:11	Satyam Kumar Thakur:	+1
+00:50:11	Mohan:	yes
+00:50:12	Nikhil Athikari:	++
+00:50:12	Prudhvi Manvith:	+
+00:50:12	Aditya Srivastava:	+1
+00:50:13	Aditya Raj Gupta:	+1
+00:50:13	vijay purohit:	+1
+00:50:14	Piyush Verma:	+1
+00:50:14	Nihal Jain:	yes
+00:50:14	Rashmi Sahu:	+1
+00:50:17	venkatesh varikuti:	Yes
+00:50:30	Sourav:	which video
+00:50:37	Nitesh Patel:	bit shift is faster
+00:50:37	Suvarna Rambala:	yes
+00:50:38	Aditya Srivastava:	yes
+00:50:38	Satyam Kumar Thakur:	yes
+00:50:39	Prudhvi Manvith:	yes
+00:50:39	Guru Jadhav:	++
+00:50:39	Aditya Raj Gupta:	yeah
+00:50:45	Mohan:	haan ji
+00:50:45	Rashmi Sahu:	+1
+00:51:16	Raju Gouda:	inbuilt pow() has precision issues- do we need to build our own function?
+00:51:18	Aditya Raj Gupta:	binary exponentiation pow fxn
+00:51:29	Satyam Kumar Thakur:	log n
+00:51:34	Prakhar Bhargava:	will % operator work on floats?
+00:51:35	Aditya Raj Gupta:	log n
+00:51:36	Nihal Jain:	binary log n
+00:52:06	Prakhar Bhargava:	yes
+00:52:08	Aditya Raj Gupta:	in assignment there was a question to apply mod on float so searched it told me to use fmod
+00:52:14	Guru Jadhav:	2^n
+00:52:19	rahul dagar:	n(n+1)/2
+00:52:19	Samyak Gupta:	2^n -1
+00:52:19	Sparsh Singh:	2 ^ n - 1
+00:52:21	vijay purohit:	2^n-1
+00:52:22	Shreh:	2^n-1
+00:52:22	Rashmi Sahu:	2^n-1
+00:52:22	Aditya Srivastava:	2*n-1
+00:52:52	Satyam Kumar Thakur:	+1
+00:52:53	Pratyaksh Gour:	+1
+00:52:53	ashutosh:	yes
+00:52:53	Sayak Saha:	+1
+00:52:53	vijay purohit:	+1
+00:52:54	Suvarna Rambala:	yes
+00:52:54	Guru Jadhav:	++
+00:52:54	Prudhvi Manvith:	yes
+00:52:55	Aditya Srivastava:	yes
+00:52:55	Shubham Dalvi:	yes
+00:52:55	Vikash Raj:	+1
+00:52:59	Madaka Venkata Vignan:	yes
+00:53:04	19BTRIS029 PRATYUSH PANDEY:	+1
+00:53:22	Satyam Kumar Thakur:	yes
+00:53:23	Chada Praneeth:	binary exp
+00:53:24	Guru Jadhav:	++
+00:53:25	venkatesh varikuti:	Yes
+00:53:26	Sayak Saha:	+1
+00:53:27	Abhimanyu Raj Kumar:	+1
+00:53:28	Aditya Raj Gupta:	yeah
+00:53:29	vijay purohit:	yes
+00:53:38	Sayak Saha:	+1
+00:53:40	Prudhvi Manvith:	yes
+00:53:40	Guru Jadhav:	++
+00:53:41	Abhimanyu Raj Kumar:	+1
+00:53:41	Satyam Kumar Thakur:	yes
+00:53:43	Samyak Gupta:	+1
+00:53:45	Raj B:	+1
+00:53:46	venkatesh varikuti:	Yes
+00:53:50	19BTRIS029 PRATYUSH PANDEY:	Yes
+00:53:51	Rashmi Sahu:	+1
+00:53:55	Guru Jadhav:	1
+00:54:06	Aditya Raj Gupta:	x^n = x*x*n-1 if odd else (x^2)^n/2
+00:54:08	Prakhar Bhargava:	yes
+00:54:08	vijay purohit:	+1
+00:54:11	Shreh:	using recursion
+00:54:11	19BTRIS029 PRATYUSH PANDEY:	Yes
+00:54:11	Vinod Munjal:	recursion
+00:54:12	Rashmi Sahu:	+1
+00:54:12	Satyam Kumar Thakur:	+1
+00:54:14	Raj B:	+1
+00:54:31	Hitesh Ranjan Mohanty:	Sir but how does b-1 differ from b
+00:54:40	Hitesh Ranjan Mohanty:	like how fast is it
+00:55:11	Aditya Raj Gupta:	yeah
+00:55:12	Abhimanyu Raj Kumar:	+1
+00:55:13	Aditya Raj Gupta:	why not ll fxn type
+00:55:13	Rashmi Sahu:	+1
+00:55:14	19BTRIS029 PRATYUSH PANDEY:	Yes
+00:55:15	Shreh:	+1
+00:55:20	Madaka Venkata Vignan:	yes
+00:55:23	Mohan:	return binPow(a*a, b/2)
+00:55:23	vijay purohit:	+1
+00:55:39	Raju Gouda:	also need to do mod
+00:55:53	Mayank Jain:	how is it fast / what benefit do we get?
+00:55:59	Aditya Raj Gupta:	better to use while since recursion causes stack overflow
+00:56:01	Satyam Kumar Thakur:	+1
+00:56:01	Mohan:	perfect
+00:56:13	19BTRIS029 PRATYUSH PANDEY:	Yes
+00:56:14	Piyush Verma:	+1
+00:56:16	Nikhil Athikari:	+1
+00:56:16	Abhimanyu Raj Kumar:	+1
+00:56:17	Aditya Raj Gupta:	+1
+00:56:18	Hitesh Ranjan Mohanty:	+1
+00:56:19	Pratyaksh Gour:	+1
+00:56:19	Shubham Dalvi:	yes
+00:56:20	Prudhvi Manvith:	+1
+00:56:23	Mohan:	I think log n
+00:56:35	Guru Jadhav:	b/2
+00:56:40	Harshit Arya:	buyut it will become even
+00:56:40	ashutosh:	every time power divides by 2
+00:56:42	Nitesh Patel:	first
+00:56:56	ashutosh:	yes
+00:56:56	vijay purohit:	+1
+00:56:57	Guru Jadhav:	++
+00:56:57	19BTRIS029 PRATYUSH PANDEY:	Yes
+00:56:58	Abhimanyu Raj Kumar:	+1
+00:56:58	Satyam Kumar Thakur:	yep
+00:56:58	Aditya Raj Gupta:	yes
+00:56:58	Nitesh Patel:	yes
+00:56:59	Gulshan Mehra:	+1
+00:56:59	Nihal Jain:	yes
+00:56:59	Mohan:	yes
+00:57:00	Prakhar Bhargava:	yes
+00:57:00	Suvarna Rambala:	yup
+00:57:01	Rashmi Sahu:	+1
+00:57:56	Shreh:	yes
+00:57:57	Sidak Chhabra:	how half ?
+00:57:57	Prakhar Bhargava:	yes
+00:57:57	Aditya Raj Gupta:	+1
+00:57:58	19BTRIS029 PRATYUSH PANDEY:	Yes
+00:57:59	Guru Jadhav:	++
+00:58:00	Prudhvi Manvith:	yes
+00:58:03	rahul dagar:	b/w logn and n
+00:58:05	Satyam Kumar Thakur:	+1
+00:58:09	Sidak Chhabra:	got it
+00:58:10	Suvarna Rambala:	+1
+00:58:14	vijay purohit:	+1
+00:58:19	Mohan:	logn + some constants
+00:58:57	jai:	int temp = binpow(a,b/2);
+int ans = temp*temp;
+if(b%2) ans *= a;
+00:58:57	ashutosh:	yes
+00:58:57	Guru Jadhav:	++
+00:58:58	Pratyaksh Gour:	+1
+00:59:00	Satyam Kumar Thakur:	+1
+00:59:08	Sayak Saha:	what will same code be in loop without recursion?
+00:59:30	Satyam Kumar Thakur:	iterative uses different logic
+00:59:42	Nitesh Patel:	loop is faster or recursion
+00:59:43	Nitesh Patel:	?
+00:59:47	rahul dagar:	same if else
+01:00:05	Mohan:	we can avoid recursive stack space by iterative
+01:00:12	Sayak Saha:	ok understood
+01:00:21	Satyam Kumar Thakur:	+1
+01:00:30	ashutosh:	yes
+01:00:30	Mohan:	+1
+01:00:31	vijay purohit:	+1
+01:00:31	19BTRIS029 PRATYUSH PANDEY:	Yes
+01:00:32	Aditya Raj Gupta:	+1
+01:00:33	Tanush Nanawati:	+1
+01:00:40	Siddu mulkalla:	doesnt it overflow?? when dividing by 2 and multiplying??
+01:00:49	Rashmi Sahu:	+1
+01:00:51	Sayak Saha:	+1
+01:00:51	19BTRIS029 PRATYUSH PANDEY:	Yes
+01:01:06	vijay purohit:	+1
+01:01:06	Zaratsu:	+1
+01:01:06	ashutosh:	+1
+01:01:07	Mohan:	1
+01:01:09	vijay purohit:	clear
+01:01:19	Hitesh Ranjan Mohanty:	+1
+01:01:19	Aditya Raj Gupta:	+1
+01:01:38	Sayak Saha:	+1
+01:01:39	Guru Jadhav:	++
+01:01:40	Raj B:	+1
+01:01:40	vijay purohit:	clear
+01:01:41	19BTRIS029 PRATYUSH PANDEY:	Yes
+01:01:45	Mohan:	But library functions like pow is always in optimal isnt it?
+01:02:13	Mohan:	OK
+01:02:20	Vinod Munjal:	will we use mod here also as if n is greater than 62 2^n can overflow
+01:02:30	Aditya Raj Gupta:	so is the sort fxn optimal in c++
+01:02:34	Shubhranshu Majumdar:	sort is optimal(too opt)
+01:03:45	Siddu mulkalla:	that will overflow if you dont use mod
+01:03:58	Vinod Munjal:	this can not be the final answer
+01:04:12	Guru Jadhav:	++
+01:04:12	vijay purohit:	clear
+01:04:13	Vinod Munjal:	it need to be even
+01:04:13	Aditya Srivastava:	yes
+01:04:14	Satyam Kumar Thakur:	y
+01:04:15	Mohan:	+1. Let's move on
+01:04:16	Nikhil Athikari:	+1
+01:04:55	Guru Jadhav:	Replying to "it need to be even"
+
+no it doesn't have to be because we are mod
+01:05:07	ashutosh:	2
+01:05:08	vijay purohit:	4
+01:05:08	Mohan:	2
+01:05:08	Satyam Kumar Thakur:	2
+01:05:09	rahul dagar:	2
+01:05:09	Vinod Munjal:	3
+01:05:09	Nikhil Athikari:	2
+01:05:10	Vinod Munjal:	3
+01:05:10	Guru Jadhav:	2
+01:05:11	Shubhranshu Majumdar:	2
+01:05:12	Aditya Raj Gupta:	2
+01:05:13	vijay purohit:	2
+01:05:14	ashutosh:	2
+01:05:15	Nihal Jain:	2
+01:05:17	Zaratsu:	2
+01:05:18	Sourav:	2
+01:05:19	Sourav:	22
+01:05:30	Guru Jadhav:	3/4
+01:05:32	vijay purohit:	3/4
+01:05:33	Shubhranshu Majumdar:	no
+01:05:33	rahul dagar:	3/4
+01:05:35	Satyam Kumar Thakur:	no
+01:05:37	vijay purohit:	n0
+01:05:40	Guru Jadhav:	0
+01:05:42	Mohan:	).75
+01:05:44	Shreh:	3/4 mod 5
+01:05:51	Zaratsu:	0.75/0
+01:05:58	Sayak Saha:	+1
+01:06:04	Pratyaksh Gour:	multiply it using inverse of division
+01:06:32	Shubhranshu Majumdar:	fermat
+01:06:58	rahul dagar:	3
+01:06:59	Satyam Kumar Thakur:	5
+01:07:02	ashutosh:	5
+01:07:02	Harshit Arya:	5
+01:07:03	Samyak Gupta:	3^5
+01:07:04	ashutosh:	5
+01:07:07	Siddu mulkalla:	5
+01:07:08	Guru Jadhav:	5
+01:07:09	Aditya Srivastava:	5
+01:07:09	Zaratsu:	5
+01:07:11	Sayak Saha:	1/3
+01:07:44	Satyam Kumar Thakur:	yes
+01:07:47	Sayak Saha:	+1
+01:07:49	Harshit Arya:	yessssssssss
+01:07:49	Zaratsu:	+1
+01:07:55	vijay purohit:	how to find inverse
+01:08:02	Satyam Kumar Thakur:	2
+01:08:02	Mohan:	2
+01:08:03	ashutosh:	2]
+01:08:05	Nihal Jain:	2
+01:08:06	Pulkit Rastogi:	2
+01:08:06	vijay purohit:	2
+01:08:21	Mohan:	2
+01:09:03	Mohan:	But I think there is no usecase to use mod for division.
+01:09:28	ashutosh:	how do we get inverse in code?
+01:09:29	Harshit Arya:	in mod inverse built in?
+01:09:39	Nevil Jeesan:	use case will come in PnC
+01:09:44	Swarnadip Kar:	nCr
+01:09:51	Satyam Kumar Thakur:	using flt
+01:09:54	Mohan:	Reacted to "use case will come..." with 👍
+01:09:57	Aditya Srivastava:	0
+01:09:58	Abhimanyu Raj Kumar:	1
+01:09:58	Satyam Kumar Thakur:	0
+01:09:59	Pulkit Rastogi:	1
+01:10:12	Harshit Arya:	not defined
+01:10:17	Nitesh Patel:	not possible 1/0 undefined
+01:10:18	Siddu mulkalla:	not possible
+01:10:19	Guru Jadhav:	N/A
+01:10:20	Nihal Jain:	nd
+01:10:25	Aditya Raj Gupta:	not exist
+01:10:32	Satyam Kumar Thakur:	yes
+01:10:33	ashutosh:	yes
+01:10:34	Shreh:	8
+01:10:34	Zaratsu:	+1
+01:10:37	Satyam Kumar Thakur:	1
+01:10:39	Raju Gouda:	1
+01:10:40	Prakhar Bhargava:	1
+01:10:42	Samyak Gupta:	1
+01:10:46	Shreh:	ahh
+01:10:52	Prakhar Bhargava:	4
+01:10:52	Nitesh Patel:	1/2 -> 0.5
+01:10:53	Nimitt Pamecha:	4
+01:10:53	Nikhil Athikari:	4
+01:10:54	Raju Gouda:	4
+01:10:54	Siddu mulkalla:	4
+01:10:54	Sidak Chhabra:	4
+01:10:55	Satyam Kumar Thakur:	4
+01:10:55	ashutosh:	4
+01:11:07	Prakhar Bhargava:	5
+01:11:07	Sidak Chhabra:	5
+01:11:07	Siddu mulkalla:	5
+01:11:08	Nimitt Pamecha:	5
+01:11:08	Raju Gouda:	5
+01:11:08	Aditya Raj Gupta:	5
+01:11:09	Satyam Kumar Thakur:	5
+01:11:09	Zaratsu:	5
+01:11:09	Samyak Gupta:	5
+01:11:17	Sidak Chhabra:	2
+01:11:17	Zaratsu:	2
+01:11:17	Shreh:	2
+01:11:17	ashutosh:	2
+01:11:17	Satyam Kumar Thakur:	2
+01:11:18	Raju Gouda:	2
+01:11:18	Aditya Raj Gupta:	2
+01:11:18	Nimitt Pamecha:	2
+01:11:18	Gulshan Mehra:	2
+01:11:19	ashutosh:	2
+01:11:20	Guru Jadhav:	2
+01:11:26	Aditya Raj Gupta:	3
+01:11:26	Sidak Chhabra:	3
+01:11:33	Satyam Kumar Thakur:	3
+01:11:33	ashutosh:	3
+01:11:35	Zaratsu:	3
+01:11:35	ashutosh:	3
+01:11:35	Pulkit Rastogi:	then 5 invese is 3
+01:11:36	vijay purohit:	3
+01:11:36	ashutosh:	3
+01:11:37	Prakhar Bhargava:	6
+01:11:38	Raju Gouda:	6
+01:11:38	Shreh:	6
+01:11:40	Tanush Nanawati:	6
+01:11:42	Prakhar Bhargava:	6
+01:11:44	Nikhil Athikari:	6
+01:11:45	ashutosh:	6
+01:11:45	Satyam Kumar Thakur:	6
+01:11:45	Prudhvi Manvith:	6
+01:11:46	Aditya Raj Gupta:	6
+01:11:48	Siddu mulkalla:	6
+01:11:49	Zaratsu:	6
+01:11:51	vijay purohit:	6....
+01:11:51	Samyak Gupta:	6
+01:12:02	Mohan:	+1
+01:12:06	Nitesh Patel:	yes
+01:12:08	Nitesh Patel:	!!
+01:12:08	Pulkit Rastogi:	Yes
+01:12:09	ashutosh:	yes
+01:12:10	Nikhil Athikari:	++
+01:12:10	Prudhvi Manvith:	yes
+01:12:10	Guru Jadhav:	++
+01:12:11	Sayak Saha:	+1
+01:12:12	Suvarna Rambala:	+1
+01:12:12	Samyak Gupta:	yes
+01:12:13	Zaratsu:	+1
+01:12:13	Nitesh Patel:	amazing
+01:12:13	Raj B:	+1
+01:12:14	Satyam Kumar Thakur:	+1
+01:12:14	Tanush Nanawati:	+1
+01:12:15	Shreh:	discrete maths class yaad aa gayi
+01:12:17	Pratyaksh Gour:	+1
+01:12:18	Rashmi Sahu:	+1
+01:12:39	Prakhar Bhargava:	dne
+01:12:42	ashutosh:	dne
+01:12:46	Nitesh Patel:	undef
+01:12:46	ashutosh:	1
+01:12:47	Nikhil Athikari:	1
+01:12:47	Aditya Srivastava:	1
+01:12:48	Shubham Dalvi:	1
+01:12:48	Nitesh Patel:	1
+01:12:49	Pulkit Rastogi:	1
+01:12:50	vijay purohit:	1
+01:12:50	Nitesh Patel:	4
+01:13:02	Nitesh Patel:	3
+01:13:04	Nitesh Patel:	3
+01:13:11	Gulshan Mehra:	4
+01:13:17	Swarnadip Kar:	DNE
+01:13:18	Rohit Singh:	doesnt exist
+01:13:18	Nitesh Patel:	no number
+01:13:19	Prakhar Bhargava:	dne
+01:13:21	ashutosh:	dne
+01:13:22	vijay purohit:	dne
+01:13:22	Tanush Nanawati:	no number
+01:13:23	Mohan:	9
+01:13:23	Samyak Gupta:	dne
+01:13:24	Shreh:	all will be even and even with 2 is 0
+01:13:25	Nitesh Patel:	even or odd produce even
+01:13:28	Sourav:	nto possible
+01:13:32	Harshit Arya:	ohh that's why we need primes
+01:13:34	Swarnadip Kar:	DNe
+01:13:35	Tanush Nanawati:	dne for 3 as well
+01:13:37	Nikhil Athikari:	dne
+01:13:37	Prudhvi Manvith:	dne
+01:13:39	vijay purohit:	dne
+01:13:40	Zaratsu:	dne
+01:13:41	ashutosh:	dne
+01:13:41	Prakhar Bhargava:	dne
+01:13:45	Samyak Gupta:	dne
+01:13:52	Rohit Singh:	dne
+01:13:52	Swarnadip Kar:	DNE
+01:13:52	Shubham Dalvi:	dne
+01:13:53	vijay purohit:	dne
+01:13:54	Zaratsu:	dne
+01:13:54	ashutosh:	dne
+01:13:54	Siddu mulkalla:	no
+01:13:55	Nitesh Patel:	DNE
+01:13:56	Raju Gouda:	for even modulo the inverse will not be unique, or they might not exist
+01:13:57	Guru Jadhav:	why it doesn't exist ? because there are multiples ?
+01:13:58	Samyak Gupta:	dne
+01:13:59	Nitesh Patel:	DNE
+01:13:59	Prakhar Bhargava:	dne
+01:14:19	Tanush Nanawati:	5
+01:14:20	Sourav:	7
+01:14:20	Nikhil Athikari:	2
+01:14:20	Harshit Arya:	5
+01:14:21	ashutosh:	5
+01:14:23	Nitesh Patel:	5
+01:14:23	Satyam Kumar Thakur:	5
+01:14:25	Aditya Raj Gupta:	5
+01:14:25	Nitesh Patel:	+5
+01:14:26	Sourav:	5
+01:14:26	vijay purohit:	7
+01:14:27	Vikash Raj:	5
+01:14:27	Pulkit Rastogi:	5
+01:14:28	Samyak Gupta:	5
+01:14:28	Zaratsu:	5
+01:14:28	vijay purohit:	5
+01:14:40	Sayak Saha:	now understood
+01:14:55	Satyam Kumar Thakur:	+1
+01:14:55	vijay purohit:	clear
+01:14:56	Mohan:	Now understood
+01:14:57	Sayak Saha:	+1
+01:14:57	Pulkit Rastogi:	yes
+01:14:57	Shubham Dalvi:	yes
+01:14:58	Raj B:	+1
+01:14:59	ashutosh:	yes
+01:14:59	Samyak Gupta:	+1
+01:15:00	Sourav:	cleear
+01:15:01	Aditya Srivastava:	!1
+01:15:02	Prudhvi Manvith:	+1
+01:15:05	Avinash Birajdar:	yes
+01:15:33	rahul dagar:	is it zeta func??
+01:15:34	Sayak Saha:	+1
+01:15:36	Nihal Jain:	yes
+01:15:36	Pratyaksh Gour:	+1
+01:15:49	Mohan:	yes included all nums less than 7
+01:15:52	Satyam Kumar Thakur:	yes
+01:15:54	vijay purohit:	clear
+01:15:55	Rashmi Sahu:	+1
+01:16:10	rahul dagar:	Riemann hyp
+01:16:17	Shubhranshu Majumdar:	fermat
+01:16:17	Samyak Gupta:	fermat little theorem
+01:16:22	Harshit Arya:	ext euclidean
+01:16:25	Guru Jadhav:	ferman
+01:16:30	Aditya Raj Gupta:	fermat
+01:17:10	Satyam Kumar Thakur:	yes
+01:17:10	vijay purohit:	+1
+01:17:13	Nikhil Athikari:	yes
+01:17:19	Satyam Kumar Thakur:	+1
+01:17:25	Guru Jadhav:	same for as a * x = 1 mod p
+01:17:31	Guru Jadhav:	++
+01:17:44	Nevil Jeesan:	could u repeat it
+01:18:31	Guru Jadhav:	bhaiya can there be ever a such scenario where a is multiple of p ?
+01:18:51	Nevil Jeesan:	sir could u repeat fermat therem?
+01:19:05	vijay purohit:	a^p-1
+01:19:11	Sayak Saha:	so we find a^10e9+5?
+01:19:27	Nimitt Pamecha:	A number can have many inverse , so did we say that this will be the minimum?
+01:19:37	Nitesh Patel:	yes
+01:20:11	Sayak Saha:	+1
+01:20:13	vijay purohit:	+1
+01:20:14	Nevil Jeesan:	+1
+01:20:14	Satyam Kumar Thakur:	yes
+01:20:35	Samyak Gupta:	+1
+01:21:18	Sayak Saha:	+1
+01:21:20	Satyam Kumar Thakur:	+1
+01:21:22	Samyak Gupta:	+1
+01:21:22	19BTRIS029 PRATYUSH PANDEY:	Yes
+01:21:26	Pulkit Rastogi:	yes
+01:22:34	Guru Jadhav:	++
+01:22:36	Satyam Kumar Thakur:	+1
+01:22:38	Rashmi Sahu:	+1
+01:23:01	Sayak Saha:	+1
+01:23:03	Nikhil Athikari:	+++
+01:23:03	Nevil Jeesan:	+1
+01:23:24	Abhimanyu Raj Kumar:	long long
+01:23:26	Sayak Saha:	never use pow
+01:23:27	Shreh:	long lomg
+01:23:31	Shreh:	no pow
+01:23:36	ashutosh:	2 at a time
+01:23:36	Guru Jadhav:	process 2 at atime
+01:23:38	Shreh:	process 2 step
+01:23:38	Prakhar Bhargava:	2 nums at a time
+01:23:38	Rashmi Sahu:	process 2 at a time
+01:23:38	Aditya Raj Gupta:	use ll , only multiple 2 oper , not use pow and use inverse for division
+01:23:38	Sayak Saha:	inverse when divide
+01:23:42	Guru Jadhav:	inverse
+01:23:45	Rashmi Sahu:	inverse
+01:23:46	Shreh:	inverse when divide
+01:23:53	vijay purohit:	never divide after mod  use inverse
+01:23:58	Raju Gouda:	and negative
+01:25:04	Satyam Kumar Thakur:	-4
+01:25:05	Samyak Gupta:	-4
+01:25:09	ashutosh:	-4
+01:25:09	Rashmi Sahu:	1
+01:25:15	Satyam Kumar Thakur:	yes
+01:25:15	Rashmi Sahu:	-4
+01:25:16	Nitesh Patel:	mod - ans
+01:25:18	vijay purohit:	yes +
+01:25:19	Aditya Raj Gupta:	yeah -4
+01:25:19	Shreh:	yes
+01:25:22	Aditya Raj Gupta:	yeah -4
+01:25:30	vijay purohit:	python was giving 1
+01:25:30	Prakhar Bhargava:	1
+01:25:30	Gulshan Mehra:	1
+01:25:32	Aditya Raj Gupta:	1
+01:25:34	Rashmi Sahu:	1
+01:25:35	Shreh:	1
+01:25:36	Aditya Raj Gupta:	1
+01:25:37	vijay purohit:	1
+01:25:37	Guru Jadhav:	1
+01:25:37	Shreh:	1
+01:25:38	Satyam Kumar Thakur:	1
+01:25:38	Rashmi Sahu:	1
+01:25:38	Aditya Raj Gupta:	1
+01:25:39	Sayak Saha:	1
+01:25:57	Aditya Raj Gupta:	((x%mod)+mod)%mod
+01:26:01	Gulshan Mehra:	2
+01:26:01	Shreh:	2
+01:26:09	Shubham Manderwal:	yoo
+01:26:26	Shubham Manderwal:	goosebumps
+01:26:34	Shreh:	magic
+01:26:40	Rashmi Sahu:	+1
+01:26:40	Mayank Jain:	its like watching monalisa being painted
+01:26:41	ashutosh:	+1
+01:26:42	Shreh:	yes
+01:26:43	Mohan:	1
+01:26:43	Gulshan Mehra:	+1
+01:26:44	Nikhil Athikari:	++
+01:26:44	Tanush Nanawati:	+1
+01:26:45	Sneha Makharia:	yes
+01:26:45	Chandrika:	+1
+01:26:45	Samyak Gupta:	+1
+01:26:46	Pratyaksh Gour:	+1
+01:26:46	ashutosh:	Reacted to "its like watching ..." with 😂
+01:26:47	Omkar:	+1
+01:27:05	Aditya Raj Gupta:	so like I can take normal mod of neg number and then finally apply this formula
+01:27:07	Guru Jadhav:	the -ve values can be from -(m-1) to 0 and when we add m to it, it flips to +ve side
+01:27:29	ashutosh:	Reacted to "the -ve values can..." with 👍
+01:27:34	Sayak Saha:	Reacted to "the -ve values can be from -(m-1) to 0 and when we add m to it, it flips to +ve side" with 👍
+01:27:41	Mayank Jain:	can we define a macro or inline function to do this calc
+01:27:57	Sourav:	Reacted to "the -ve values can..." with 👍
+01:29:02	rahul dagar:	basically using eqns to minimize operations on rhs ...
+01:29:03	Rashmi Sahu:	+1
+01:29:04	Nikhil Athikari:	yes
+01:29:05	Mohan:	+1
+01:29:06	Pulkit Rastogi:	yes
+01:29:12	Gulshan Mehra:	+1
+01:29:50	Sayak Saha:	we will use formula of (a-b)^2?
+01:30:26	rahul dagar:	calc c separately
+01:30:53	Guru Jadhav:	it is c^1 ?
+01:31:03	Guru Jadhav:	or c! ?
+01:31:05	Aditya Raj Gupta:	precompute factorial for the factorial number upto 20
+01:31:06	Chada Praneeth:	calculate a ,(b-f)^2 and  last term separatly and apply mod foreach and atlast while adding also mod
+01:31:07	rahul dagar:	c factorial
+01:31:23	ashutosh:	troublesome part is C! / D^E, so for that we can do ( C! * (D^E)^-1)%mod
+01:31:46	Samyak Gupta:	for calculating c! / d^e -> we will calculate c! using mod multiplication and then repetitvely divide d , e times
+01:31:58	ashutosh:	Replying to "for calculating c!..."
+
+but we cant divide after mod
+01:32:23	Samyak Gupta:	Replying to "for calculating c!..."
+
+we can't divide denominator after mod
+01:32:23	Sourav:	c! * d^e-2
+01:32:23	Pulkit Rastogi:	Reacted to "its like watching monalisa being painted" with 😂
+01:32:28	Satyam Kumar Thakur:	a+(b-f)*(b-f)%m+c! *inv(d^E)%m
+01:32:36	Zaratsu:	Replying to "for calculating c! / d^e -> we will calculate c! using mod multiplication and then repetitvely divide d , e times"
+
+we can multiply inv instead
+01:32:39	ashutosh:	Reacted to "a+(b-f)*(b-f)%m+c!..." with 👍
+01:32:41	Samyak Gupta:	Replying to "for calculating c!..."
+
+we wil divide e one by one
+01:32:42	Swarnadip Kar:	K= (A + ((B-F)*(B-F))%M)%M
+Fact =1;
+for(int I=1;i<=C;i++) {
+    Fact = (Fact*i)%M
+}
+L=(Fact * inv(binpow(D,E))) % M
+
+(K*L) %M
+01:32:48	Sourav:	Reacted to "a+(b-f)*(b-f)%m+c!..." with 👍
+01:33:11	ashutosh:	Replying to "for calculating c!..."
+
+we have to do inv and do modulo multiplication
+01:33:13	rahul dagar:	D^e prime factors
+01:33:15	Aditya Srivastava:	(A ) + ((b-f) *(b-f))%mod + c(c-1)%mod * inv(binpow(D,E) %mod
+01:33:16	Samyak Gupta:	for calculating c! / d^e -> we will calculate c! using mod multiplication and then repetitvely divide d , e times
+01:33:20	Aditya Raj Gupta:	precompute factorial for the factorial number upto 20
+01:33:40	Guru Jadhav:	int DToE = binpow(D, E, MOD;    int Cfact = fact(C, MOD);    int BAddF = binpow((B % MOD) + (F % MOD) % MOD), 2, MOD)
+01:34:16	rahul dagar:	then eliminate then do multiplic wid modulo
+01:34:20	Sourav:	Reacted to "K= (A + ((B-F)*(B-..." with 👍
+01:35:06	venkatesh varikuti:	for b-f mod is not required right
+01:35:51	venkatesh varikuti:	Clear
+01:35:56	Nevil Jeesan:	all inputs can go upto 1e9 right
+01:36:08	Guru Jadhav:	aree bhai ne bola karne ka to karne ka
+01:36:09	Nevil Jeesan:	ok
+01:36:14	Shreh:	c less than 20
+01:36:14	Prakhar Bhargava:	how not required?
+01:36:23	Nevil Jeesan:	Reacted to "c less than 20" with 👍
+01:36:32	Aditya Raj Gupta:	and then inverse
+01:36:39	Tanush Nanawati:	(A+BINPOW(B-F,2)%MOD+((FACT(C)%MOD)*INV(BIMPOW(D,E)%MOD)%MOD)%MOD
+01:37:10	Prakhar Bhargava:	if f<0 b-f can explode
+01:37:11	Sayak Saha:	+1
+01:37:12	Satyam Kumar Thakur:	+1
+01:37:14	ashutosh:	Replying to "for calculating c!..."
+
+inverse it is
+01:37:15	Samyak Gupta:	+1
+01:37:16	Sourav:	n1
+01:38:09	Harshit Arya:	shouldn't we do rule 5 for temp1
+01:38:09	Mohan:	clear
+01:38:12	Gulshan Mehra:	+1
+01:38:14	ashutosh:	+1
+01:38:14	19BTRIS029 PRATYUSH PANDEY:	Yes
+01:38:14	Aditya Srivastava:	yes
+01:38:18	venkatesh varikuti:	+1
+01:38:20	Zaratsu:	+1
+01:39:23	ashutosh:	+1
+01:39:23	Aditya Raj Gupta:	+1
+01:39:23	Aditya Srivastava:	+1
+01:39:23	Satyam Kumar Thakur:	+1
+01:39:23	19BTRIS029 PRATYUSH PANDEY:	Yes
+01:39:24	Mohan:	+1
+01:39:24	Samyak Gupta:	+1
+01:39:26	Pulkit Rastogi:	yes clear
+01:39:27	Sneha Makharia:	+1
+01:39:33	Nihal Jain:	clr
+01:39:34	Mohan:	nope
+01:39:38	Rashmi Sahu:	clr
+01:39:59	Harshit Arya:	this week's assig nment will be on mod arithmetic na?
+01:40:08	Harshit Arya:	ok
+01:40:16	Harshit Arya:	yess yess
+01:41:52	vijay purohit:	huh?
+01:41:52	Aditya Raj Gupta:	geometric series
+01:41:54	Sourav:	for (i=0 - n ){
+binpow(a,i)
+01:41:59	Nevil Jeesan:	gp
+01:42:03	Aditya Srivastava:	gp
+01:42:05	ashutosh:	gp
+01:42:07	Shubhranshu Majumdar:	gp
+01:42:09	Aditya Raj Gupta:	sum of gp formula
+01:42:10	Swarnadip Kar:	GP fprnula with r=1 expecttion
+01:42:16	Guru Jadhav:	10^8 is max ops
+01:42:18	Prakhar Bhargava:	2
+01:42:21	Prakhar Bhargava:	yes
+01:42:24	Harshit Arya:	Chinese rem?
+01:42:26	ashutosh:	for prime we can use inverse modulo
+01:42:33	Prakhar Bhargava:	yes
+01:42:38	Rohit Singh:	if binpow cube would have been -ve , then shouldnt negative be resolved there only . Will the next set of calculation not disrupt the actual ans.
+01:42:40	Aditya Raj Gupta:	ext Euclidean
+01:42:46	Nihal Jain:	it will be divisible
+01:42:59	vijay purohit:	but without gp for loop work?
+01:43:27	Guru Jadhav:	10^8
+01:43:42	Atulit Sarawagi:	Cyclicity?
+01:43:42	Guru Jadhav:	++
+01:43:43	Mohan:	1
+01:43:44	Satyam Kumar Thakur:	yes
+01:43:44	Abhimanyu Raj Kumar:	4++
+01:43:45	vijay purohit:	clear
+01:43:50	Nitesh Patel:	clear
+01:43:51	Rashmi Sahu:	+1
+01:43:59	Chada Praneeth:	a%M can give some idea,and then we can combine
+01:43:59	Sayak Saha:	true
+01:44:08	Guru Jadhav:	this looks like (n * n + 1) / 2 with power
+01:44:08	Shreh:	should we
+01:44:15	Aditya Raj Gupta:	can we preompute
